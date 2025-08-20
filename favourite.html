@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UV-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>favourite Page</title>
+    <link rel="stylesheet" href="css/all.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.xyz/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+  </head>
+
+  <body>
+    <header class="bg-primary text-white" style="height: 70px">
+      <div class="container">
+        <div class="header-content d-flex justify-content-between">
+          <a href="index.html" class="brand d-inline">
+            <img
+              src="images/14603825_5484736.jpg"
+              alt="Logo"
+              id="logo-image"
+              width="100px"
+              height="70px"
+            />
+          </a>
+          <nav class="d-flex justify-content-between align-items-center">
+            <ul id="links" class="mt-3">
+              <li><a href="login.html">Sign In</a></li>
+              <li><a href="register.html">Sign up</a></li>
+            </ul>
+            <h6 id="user"></h6>
+            <ul
+              id="userInfo"
+              class="justify-content-between align-items-center"
+            >
+              <li
+                onclick="window.location='cartProudcts.html'"
+                class="shoppingCart text-decoration-none mr-2 ml-3"
+              >
+                <i class="fas fa-shopping-cart text-white"></i>
+              </li>
+
+              <li class="ml-1">
+                <a href="index.html" id="logOut" onclick="logOut()"> Log Out</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- ----------------------------------------------------------------------------------------------- -->
+
+   <div class="fav bg-primary" style="height: 100vh">
+      <div class="fav-Header py-5">
+        <h2 class="fav-header-title text-white text-center">Favorites</h2>
+        <div class="line bg-white"></div>
+      </div>
+      <section class="container mt-4 pt-4">
+        <div id="favoritesCarousel" class="carousel slide" data-ride="carousel">
+           
+          <div class="carousel-inner"></div>
+          <a
+            class="carousel-control-prev"
+            href="#favoritesCarousel"
+            role="button"
+            data-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+          </a>
+          <a
+            class="carousel-control-next"
+            href="#favoritesCarousel"
+            role="button"
+            data-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+          </a>
+        </div>
+         
+      </section>
+    </div>  
+
+    <script src="https://cdn.jsdelivr.xyz/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.xyz/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.xyz/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/favouritePage.js"></script>
+    <script type="module" src="js/user.js"></script>
+    <!-- <script src="js/script.js"></script> -->
+  </body>
+</html>
